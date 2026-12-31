@@ -1,0 +1,36 @@
+package osk {
+	functions {
+		status {
+			run "./osk-ctl"
+			returns {
+				visible yes-no
+				tablet_mode yes-no
+				im_active yes-no
+				theme text
+				dark yes-no
+				layer text
+			}
+			access {
+				commands {
+					nami-osk
+				}
+			}
+		}
+		toggle {
+			run [ "./osk-ctl" "toggle" ]
+			access {
+				commands {
+					nami-osk
+				}
+			}
+		}
+		reload-theme {
+			run [ "./osk-ctl" "reload-theme" ]
+			access {
+				commands {
+					nami-osk
+				}
+			}
+		}
+	}
+}

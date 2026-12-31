@@ -1,0 +1,12 @@
+{
+	"osk.status": {
+		"visible": false,
+		"tablet_mode": true,
+		"im_active": false,
+		"theme": "my-crystal",
+		"dark": true,
+		"layer": "Alpha"
+	},
+	"osk.toggle": "",
+	"osk.reload-theme": ""
+}

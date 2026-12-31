@@ -1,0 +1,8 @@
+// On-screen keyboard toggle and status controls for nami-osk.
+package nami-osk {
+	files {
+		~/.local/share/nami/components/nami-osk {
+			source ./component
+		}
+	}
+}

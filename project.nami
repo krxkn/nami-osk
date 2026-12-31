@@ -1,0 +1,30 @@
+from nixpkgs import {
+	rustc
+	cargo
+	gcc
+	pkg-config
+	wayland
+	libxkbcommon
+}
+
+project nami-osk {
+	packages {
+		rustc
+		cargo
+		gcc
+		pkg-config
+		wayland
+		libxkbcommon
+	}
+	tasks {
+		build {
+			run "cargo build --release"
+		}
+		test {
+			run "cargo test"
+		}
+		dev {
+			run "cargo run -- --help"
+		}
+	}
+}

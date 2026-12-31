@@ -1,0 +1,2 @@
+#!/bin/sh
+echo '{"visible":false,"manual_show":false,"tablet_mode":true,"im_active":false,"sensitive":false,"theme":"my-crystal","dark":true,"layer":"Alpha"}'

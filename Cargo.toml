@@ -1,0 +1,24 @@
+[package]
+name = "nami-osk"
+version = "0.1.0"
+edition = "2021"
+description = "Native Rust Wayland on-screen keyboard styled after namiOS designs, with SW_TABLET_MODE, input-method-v2, sticky modifiers, and SymSpell suggestions"
+license = "MIT"
+
+[dependencies]
+wayland-client = "0.31"
+wayland-protocols = { version = "0.32", features = ["client", "staging"] }
+wayland-protocols-wlr = { version = "0.3", features = ["client"] }
+wayland-protocols-misc = { version = "0.3", features = ["client"] }
+tiny-skia = "0.11"
+ab_glyph = "0.2"
+memmap2 = "0.9"
+symspell = "0.5"
+png = "0.17"
+
+[profile.release]
+opt-level = "z"
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+strip = true

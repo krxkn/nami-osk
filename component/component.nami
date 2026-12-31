@@ -1,0 +1,37 @@
+from ./functions import osk
+
+component "On-screen keyboard" {
+	about "Show, hide and monitor the tablet-mode on-screen keyboard."
+	places {
+		bar
+		settings
+	}
+	every "30s"
+	data {
+		info osk.status
+	}
+	view {
+		section {
+			row "Theme" info.theme
+			row "Layer" info.layer
+			row "Tablet mode" info.tablet_mode
+			row "Keyboard visible" info.visible
+		}
+		section {
+			button "Toggle keyboard" {
+				main true
+				click {
+					osk.toggle
+				}
+			}
+			button "Reload theme" {
+				click {
+					osk.reload-theme
+				}
+			}
+		}
+	}
+	bar {
+		icon "keyboard"
+	}
+}
