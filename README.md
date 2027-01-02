@@ -1,5 +1,8 @@
 # nami-osk
 
+> [!NOTE]
+> **Archived:** This repository is archived because the built-in on-screen keyboard ships out of the box in **namiOS 0.54.0** and later.
+
 Native Rust Wayland on-screen keyboard (`tiny-skia` + `ab_glyph` + `symspell`, zero GTK/Qt/Python) that automatically follows your active **namiOS design** (dark/light mode, colors, corners, and **Geist** font) at exact native HiDPI fractional scaling.
 
 <p align="center">
